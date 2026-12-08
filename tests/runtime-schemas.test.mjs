@@ -44,6 +44,15 @@ test("grok.md's Subagent row reverted to its wording before #676 fails although 
   );
 });
 
+test("the OpenCode schema rejects passing background to subagent", () => {
+  const reverted = (path) => path.endsWith("opencode-tools.md")
+    ? read(path).replace("It always runs in the background.", "Pass `background: true`.")
+    : read(path);
+  expect(checkRuntimes(schemas, reverted).faults).toContainEqual(
+    expect.stringMatching(/references\/opencode-tools\.md:\d+: `background: true` next to `subagent` is not in OpenCode 2/),
+  );
+});
+
 describe("cellRefs", () => {
   const tools = grok.tools;
   test("checks a `name: value` value against the parameter's enum", () => {

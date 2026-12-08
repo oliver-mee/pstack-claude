@@ -12,7 +12,7 @@ export function openCodeModelNamesSection(models) {
     "Claude Code model aliases are not OpenCode model IDs. Select a configured chat model only when the user explicitly " +
     "asks for a model or variant; otherwise let the subagent inherit its model. OpenCode accepts " +
     "`providerID/modelID` or `providerID/modelID#variant` in the `subagent` tool's `model` field. " +
-    "Look up the ID and variant with the `models` tool; do not guess.\n\n" +
+    "Look up the ID and variant with `tools.opencode.models` in Code Mode or `opencode_models` when tools are listed directly; do not guess.\n\n" +
     "- The model sheet is `${XDG_CONFIG_HOME:-~/.config}/opencode/pstack-models.md`. Add that path to the " +
     "OpenCode configuration's `instructions` array to load role choices; the plugin reads the `session hook` setting directly.\n" +
     `- For role-model skills (${roleSkills(models).map(code).join(", ")}), treat a saved user choice as an explicit ` +

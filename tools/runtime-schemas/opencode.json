@@ -1,0 +1,338 @@
+{
+  "id": "opencode",
+  "runtime": "OpenCode 2",
+  "version": "2.4.5",
+  "probed": "2026-12-08",
+  "variants": [
+    "default",
+    "full-codemode",
+    "direct-tools"
+  ],
+  "tools": {
+    "automation_create": {
+      "params": [
+        "action",
+        "action.args",
+        "action.code",
+        "action.command",
+        "action.prompt",
+        "action.to",
+        "action.to.session",
+        "action.to.subagent",
+        "action.type",
+        "expires",
+        "name",
+        "trigger",
+        "trigger.args",
+        "trigger.at",
+        "trigger.cron",
+        "trigger.event",
+        "trigger.every",
+        "trigger.server",
+        "trigger.type",
+        "trigger.tz"
+      ],
+      "enums": {
+        "action.type": [
+          "code",
+          "prompt",
+          "shell"
+        ],
+        "trigger.type": [
+          "at",
+          "cron",
+          "event",
+          "every"
+        ]
+      },
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "automation_delete": {
+      "params": [
+        "id"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "automation_list": {
+      "params": [],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "automation_pause": {
+      "params": [
+        "id"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "automation_resume": {
+      "params": [
+        "id"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "cancel": {
+      "params": [
+        "ids"
+      ],
+      "variants": [
+        "full-codemode"
+      ]
+    },
+    "edit": {
+      "params": [
+        "newString",
+        "oldString",
+        "path",
+        "replaceAll"
+      ],
+      "variants": [
+        "default",
+        "direct-tools"
+      ]
+    },
+    "execute": {
+      "params": [
+        "background",
+        "code",
+        "timeout"
+      ],
+      "variants": [
+        "default",
+        "full-codemode"
+      ]
+    },
+    "glob": {
+      "params": [
+        "hidden",
+        "limit",
+        "path",
+        "pattern"
+      ],
+      "variants": [
+        "default",
+        "direct-tools"
+      ]
+    },
+    "grep": {
+      "params": [
+        "caseSensitive",
+        "include",
+        "limit",
+        "literal",
+        "path",
+        "pattern"
+      ],
+      "variants": [
+        "default",
+        "direct-tools"
+      ]
+    },
+    "opencode_list_mcp_events": {
+      "params": [
+        "server"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "opencode_list_mcp_resources": {
+      "params": [
+        "server"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "opencode_models": {
+      "params": [
+        "all",
+        "limit",
+        "offset",
+        "provider",
+        "query",
+        "type"
+      ],
+      "enums": {
+        "type": [
+          "chat",
+          "image",
+          "video"
+        ]
+      },
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "opencode_read_mcp_resource": {
+      "params": [
+        "server",
+        "uri"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "opencode_session_move": {
+      "params": [
+        "directory",
+        "sessionID"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "opencode_session_rename": {
+      "params": [
+        "sessionID",
+        "title"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "opencode_worktree_create": {
+      "params": [
+        "name"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "opencode_worktree_list": {
+      "params": [],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "opencode_worktree_remove": {
+      "params": [
+        "directory",
+        "force"
+      ],
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "question": {
+      "params": [
+        "questions",
+        "questions.header",
+        "questions.multiple",
+        "questions.options",
+        "questions.options.description",
+        "questions.options.label",
+        "questions.question"
+      ]
+    },
+    "read": {
+      "params": [
+        "limit",
+        "offset",
+        "path"
+      ],
+      "variants": [
+        "default",
+        "direct-tools"
+      ]
+    },
+    "shell": {
+      "params": [
+        "background",
+        "command",
+        "timeout",
+        "workdir"
+      ],
+      "variants": [
+        "default",
+        "direct-tools"
+      ]
+    },
+    "skill": {
+      "params": [
+        "id"
+      ]
+    },
+    "subagent": {
+      "params": [
+        "agent",
+        "description",
+        "model",
+        "prompt",
+        "sessionID"
+      ]
+    },
+    "todowrite": {
+      "params": [
+        "todos",
+        "todos.content",
+        "todos.status"
+      ],
+      "enums": {
+        "todos.status": [
+          "cancelled",
+          "completed",
+          "in_progress",
+          "pending"
+        ]
+      },
+      "variants": [
+        "direct-tools"
+      ]
+    },
+    "webfetch": {
+      "params": [
+        "format",
+        "timeout",
+        "url"
+      ],
+      "enums": {
+        "format": [
+          "html",
+          "markdown",
+          "text"
+        ]
+      },
+      "variants": [
+        "default",
+        "direct-tools"
+      ]
+    },
+    "websearch": {
+      "params": [
+        "query"
+      ],
+      "variants": [
+        "default",
+        "direct-tools"
+      ]
+    },
+    "write": {
+      "params": [
+        "content",
+        "path"
+      ],
+      "variants": [
+        "default",
+        "direct-tools"
+      ]
+    }
+  },
+  "variantSchemas": {
+    "default": {
+      "execute": {
+        "params": [
+          "code"
+        ]
+      }
+    }
+  }
+}

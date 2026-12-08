@@ -93,7 +93,10 @@ If you touched `plugins/pstack/hooks/`, `minimax-tools.md`, or the plugin's mani
 node tools/runtime-schema-probe.mjs grok ~/.grok/bin/grok > /tmp/grok.json && mv /tmp/grok.json tools/runtime-schemas/grok.json
 node tools/runtime-schema-probe.mjs codex "$(command -v codex)" > /tmp/codex.json && mv /tmp/codex.json tools/runtime-schemas/codex.json
 node tools/runtime-schema-probe.mjs freehand "$(command -v freehand)" > /tmp/freehand.json && mv /tmp/freehand.json tools/runtime-schemas/freehand.json
+node tools/runtime-schema-probe.mjs opencode "$(command -v opencode)" > /tmp/opencode.json && mv /tmp/opencode.json tools/runtime-schemas/opencode.json
 ```
+
+The OpenCode probe runs a standalone server in each throwaway profile. It captures the default tool surface, the experimental full Code Mode surface, and the direct tools OpenCode sends when `execute` is denied (with `todowrite` opted in for that variant).
 
 A `variantClaims` entry names the Tool actions row and its exact right-hand cell. The checker verifies tool availability and arguments for the claimed variant. A `fallbackTool` names the alternative the row uses in the `absentIn` variants. New snapshots record schema differences between variants. Re-probe an older snapshot before adding a variant-specific argument claim for a tool shared across variants.
 

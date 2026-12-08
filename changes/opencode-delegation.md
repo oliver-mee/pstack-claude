@@ -1,0 +1,1 @@
+Use OpenCode's native background subagent call without an extra `background` argument. Verify a child's worktree before handing it writes, and confirm writer stops before replacing the writer or shipping. The mapping now distinguishes the native cancel tool from single-session server controls and explains when read-only review is available.
